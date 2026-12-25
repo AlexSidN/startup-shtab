@@ -1,0 +1,22 @@
+{
+  "name": "shtab",
+  "displayName": "Штаб стартапа",
+  "version": "0.1.0",
+  "description": "Разворачивает в папке «штаб стартапа» и ведёт идею по шагам: потребитель, боль, разговоры с людьми, продукт, рынок. Вопросы основателям по одному, итог только после их подтверждения.",
+  "author": { "name": "AlexSidN" },
+  "homepage": "https://github.com/AlexSidN/startup-shtab",
+  "repository": "https://github.com/AlexSidN/startup-shtab",
+  "license": "MIT",
+  "keywords": ["startup", "founders", "customer-discovery", "business-plan", "russian"],
+  "dependencies": [
+    "metaskills@wondelai-skills",
+    "product-strategy@wondelai-skills",
+    "product-innovation@wondelai-skills",
+    "strategy-growth@wondelai-skills",
+    "pm-discover@pm-skills",
+    "pm-define@pm-skills",
+    "pm-determine@pm-skills",
+    "pm-deliver@pm-skills",
+    "entrepreneurship-lessons@kalyvask"
+  ]
+}
