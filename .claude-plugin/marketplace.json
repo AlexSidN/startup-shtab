@@ -3,7 +3,7 @@
   "owner": { "name": "AlexSidN" },
   "metadata": {
     "description": "Штаб стартапа: порядок шагов от идеи до первого варианта продукта, правила работы с основателями, шаблоны, агент-критик и агент-ревизор. Опирается на открытые наборы навыков других авторов.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "allowCrossMarketplaceDependenciesOn": ["wondelai-skills", "pm-skills", "kalyvask"],
   "plugins": [
