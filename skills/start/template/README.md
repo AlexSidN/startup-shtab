@@ -12,6 +12,8 @@
 | [knowledge-base/resheniya.md](knowledge-base/resheniya.md) | Решения: принято, отклонено, отложено, открытые вопросы |
 | [knowledge-base/zamechaniya.md](knowledge-base/zamechaniya.md) | Замечания ревизора, критика и Claude: владелец, состояние |
 | [knowledge-base/promakhi.md](knowledge-base/promakhi.md) | Что штаб пропустил и что после этого изменено |
+| [spor.md](spor.md) | Спор перед дорогим решением: Claude играет скептика и расспрашивает основателей |
+| [simptomy.md](simptomy.md) | С чего начинать, если пришли с бедой, а не за следующим шагом |
 | [validation/](validation/) | Проверка идеи на людях: правила разговора, журнал интервью |
 | [tracking/](tracking/) | Недельные итоги |
 | `research/` | Исследования, отчёты критика и ревизора |
