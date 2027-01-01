@@ -10,11 +10,13 @@
 | [SYSTEM.md](SYSTEM.md) | Порядок шагов, правила, установка наборов навыков |
 | [docs/](docs/) | Состояние маршрута и подтверждённые итоги шагов |
 | [knowledge-base/resheniya.md](knowledge-base/resheniya.md) | Решения: принято, отклонено, отложено, открытые вопросы |
+| [knowledge-base/zamechaniya.md](knowledge-base/zamechaniya.md) | Замечания ревизора, критика и Claude: владелец, состояние |
+| [knowledge-base/promakhi.md](knowledge-base/promakhi.md) | Что штаб пропустил и что после этого изменено |
 | [validation/](validation/) | Проверка идеи на людях: правила разговора, журнал интервью |
 | [tracking/](tracking/) | Недельные итоги |
-| `research/` | Исследования и отчёты критика |
+| `research/` | Исследования, отчёты критика и ревизора |
 | `briefs/` | Задания другим проектам |
-| `transcripts/` | Исходные записи разговоров, без правок |
+| [transcripts/](transcripts/) | Первоисточники без правок: дословные ответы основателей по шагам, записи разговоров |
 | [PROJECTS.md](PROJECTS.md) | Карта проектов и агентов |
 | [CLAUDE.md](CLAUDE.md) | Инструкция для Claude, который работает в этой папке |
 
